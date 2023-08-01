@@ -33,3 +33,15 @@ One of the following:
 
 Here you specify what should change in the projectile if the trigger conditions are passed.\
 This is an object whose **keys** are the **name** of the feature, and the **values** are an array (or single) of **keys** from the list of data instances of this object.
+
+## Example
+
+```json
+{
+  "condition": "BaseIsFormID",
+  "value": "Skyrim.esm|0x1C789",
+  "TriggerFunctions": {
+    "Homing": "key_cursor"
+  }
+}
+```
