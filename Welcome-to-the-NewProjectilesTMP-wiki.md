@@ -9,4 +9,4 @@ This mod offers many new features, such as **homing to the target**, the ability
 
 ## Next
 
-I suggest you to start with **root** of your settings file.
+I suggest you to start with [root](Root) of your settings file.
