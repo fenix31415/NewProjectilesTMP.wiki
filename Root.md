@@ -1,12 +1,17 @@
-This mod offers many new features, such as **homing to the target**, the ability to **shoot and cast several projectiles at once**, a new type of projectile - **follower**, as well as the ability to **perform an action during the flight of the projectile**. Thanks to flexible settings, you can create new projectiles by combining these functions. In this guide, we will take a detailed look at each of these functions and teach you how to use them to create unique magic projectiles and arrows.
+## Creating new types of projectiles
 
-## Important notes
+Each new feature in the mod allows you to change some parameters of the projectile. By changing these parameters, you can create many new types of projectiles. For example, the `Homing` feature allows not only to enable the homing of the projectile, but also to change its maximum rotation speed during homing. This means that you can create projectiles that slowly change their trajectory, as well as ultra-precise projectiles that always hit the target.
 
-- The settings are in the `Data/HomieSpells/HomieSpells.json` file.
-- In the [examples](https://github.com/fenix31415/NewProjectilesTMP/tree/master/examples) folder you can find minimal examples of using many functions.
-- You can load the settings directly in the game using `Numpad+7`.
-- I strongly recommend using **VS Code** to validate your file using this [schema](https://github.com/fenix31415/NewProjectilesTMP/blob/master/schema.json). Without its suggestions and validation, it is difficult to write a settings file.
+To do this, you need to create several instances of parameters for each feature and distribute them to the projectiles you need. Each feature is configured in a separate section where you can specify key-value pairs for each parameter instance.
 
-## Next
+## Triggers
 
-I suggest you to start with root of your settings file.
+In the `triggers` section, you can specify the conditions under which the projectile released by the game should change its type, as well as which parameters instance to choose. To specify this, use the key from the settings of the corresponding feature. You can use many features at single projectile at once.
+
+## HomingData
+
+In the `HomingData` section, you can configure the parameters for the `Homing` feature.
+
+## FormIDs
+
+You will often work with FormIDs when using this mod. To simplify this work, refer to the `FormIDs` section.
