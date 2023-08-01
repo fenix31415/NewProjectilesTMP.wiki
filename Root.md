@@ -13,3 +13,15 @@ In the `HomingData` section, you can configure the parameters for the `Homing` _
 ## FormIDs
 
 You will often work with FormIDs when using this mod. To simplify this work, refer to the "[FormIDs](FormIDs)" section.
+
+## Example
+
+```json
+{
+  "FormIDs": { },
+
+  "HomingData": { },
+
+  "Triggers": [ ]
+}
+```
