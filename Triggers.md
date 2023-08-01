@@ -1,0 +1,35 @@
+Every time a new projectile appears in the game, it passes the **triggers conditions test**. If the trigger passes the test, it **changes the type** of projectile according to the **data** in `TriggerFunctions`. If several triggers pass the test, then they are all **executed**, but the result depends on the feature used. For example, if two triggers use the Homing feature, then the result of the latter is applied. If both triggers use the Multicast feature, then both are triggered.
+
+## Triggers
+
+It is an **array** of objects with the following fields:
+
+* `condition`: the condition that the trigger **must satisfy**.
+* `value`: the value **required to check** the condition (for example, FormID for comparison).
+* `caster` (optional): specifies for **whom** the trigger will be triggered.
+* `TriggerFunctions`: information about **used features** in this trigger and their setting instances.
+
+## Trigger conditions
+
+There are some functions that can be used to check necessary conditions. One of the following:
+
+* `BaseIsFormID`: compare `value` with projectile's **base** FormID.
+* `EffectHasKwd`: check if projectile's spell has an **effect** with keyword with FormID = `value`.
+* `SpellHasKwd`: check if projectile's **spell** has keyword with FormID = `value`.
+* `CasterIsFormID`: compare `value` with projectile **caster** FormID.
+* `CasterBaseIsFormID`: compare `value` with projectile **caster's base** FormID.
+* `CasterHasKwd`: check if caster has **keyword** (either on base or in active effects) with FormID = `value`.
+
+## Trigger caster
+
+In addition to the condition functions, you can check whether the NPC or Player casts. You can make the trigger execute only for the player or only for the NPC. Thus, you can use one projectile in different ways for the NPC and the player.
+
+One of the following:
+* `Both` (default): trigger is not ignored.
+* `Player`: trigger is ignored if the caster is an NPC.
+* `NPC`: trigger is ignored if the caster is the Player.
+
+## TriggerFunctions
+
+Here you specify what should change in the projectile if the trigger conditions are passed.\
+This is an object whose **keys** are the **name** of the feature, and the **values** are an array (or single) of **keys** from the list of data instances of this object.
