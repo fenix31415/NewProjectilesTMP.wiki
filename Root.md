@@ -4,12 +4,12 @@ To do this, you need to create several **instances** of parameters for each _fea
 
 ## Triggers
 
-In the [triggers](triggers) section, you can specify the conditions under which the projectile released by the game should change its type, as well as which parameters instance to choose. To specify this, use the key from the settings of the corresponding feature. You can use many features at single projectile at once.
+In the "[triggers](triggers)" section, you can specify the **conditions** under which the projectile released by the game should change its type, as well as which **parameters instance** to choose. To specify this, use the **key** from the settings of the **corresponding feature**. You can use many _features_ at single projectile at once.
 
 ## HomingData
 
-In the `HomingData` section, you can configure the parameters for the `Homing` feature.
+In the `HomingData` section, you can configure the parameters for the `Homing` _feature_.
 
 ## FormIDs
 
-You will often work with FormIDs when using this mod. To simplify this work, refer to the [FormIDs](FormIDs) section.
+You will often work with FormIDs when using this mod. To simplify this work, refer to the "[FormIDs](FormIDs)" section.
