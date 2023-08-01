@@ -1,5 +1,3 @@
-# Welcome to the NewProjectilesTMP wiki
-
 This mod offers many new features, such as **homing to the target**, the ability to **shoot and cast several projectiles at once**, a new type of projectile - **follower**, as well as the ability to **perform an action during the flight of the projectile**. Thanks to flexible settings, you can create new projectiles by combining these functions. In this guide, we will take a detailed look at each of these functions and teach you how to use them to create unique magic projectiles and arrows.
 
 ## Important notes
