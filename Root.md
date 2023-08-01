@@ -1,10 +1,10 @@
-Each new feature in the mod allows you to change some parameters of the projectile. By changing these parameters, you can create many new types of projectiles. For example, the `Homing` feature allows not only to enable the homing of the projectile, but also to change its maximum rotation speed during homing. This means that you can create projectiles that slowly change their trajectory, as well as ultra-precise projectiles that always hit the target.
+Each new _feature_ in the mod allows you to change some parameters of the projectile. By changing these parameters, you can create **many new types** of projectiles. For example, the `Homing` feature allows not only to enable the homing of the projectile, but also to change its maximum **rotation speed** during homing. This means that you can create projectiles that slowly change their trajectory, as well as ultra-precise projectiles that always hit the target.
 
-To do this, you need to create several instances of parameters for each feature and distribute them to the projectiles you need. Each feature is configured in a separate section where you can specify key-value pairs for each parameter instance.
+To do this, you need to create several **instances** of parameters for each _feature_ and distribute them to the projectiles you need. Each feature is configured in a **separate section** where you can specify **key-value pairs** for each **parameter instance**.
 
 ## Triggers
 
-In the `triggers` section, you can specify the conditions under which the projectile released by the game should change its type, as well as which parameters instance to choose. To specify this, use the key from the settings of the corresponding feature. You can use many features at single projectile at once.
+In the [triggers](triggers) section, you can specify the conditions under which the projectile released by the game should change its type, as well as which parameters instance to choose. To specify this, use the key from the settings of the corresponding feature. You can use many features at single projectile at once.
 
 ## HomingData
 
