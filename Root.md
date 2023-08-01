@@ -1,5 +1,3 @@
-## Creating new types of projectiles
-
 Each new feature in the mod allows you to change some parameters of the projectile. By changing these parameters, you can create many new types of projectiles. For example, the `Homing` feature allows not only to enable the homing of the projectile, but also to change its maximum rotation speed during homing. This means that you can create projectiles that slowly change their trajectory, as well as ultra-precise projectiles that always hit the target.
 
 To do this, you need to create several instances of parameters for each feature and distribute them to the projectiles you need. Each feature is configured in a separate section where you can specify key-value pairs for each parameter instance.
