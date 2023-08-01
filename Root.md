@@ -8,7 +8,7 @@ In the "[triggers](triggers)" section, you can specify the **conditions** under 
 
 ## HomingData
 
-In the `HomingData` section, you can configure the parameters for the `Homing` _feature_.
+In the [HomingData](HomingData) section, you can configure the parameters for the `Homing` _feature_.
 
 ## FormIDs
 
