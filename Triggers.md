@@ -6,8 +6,9 @@ It is an **array** of objects with the following fields:
 
 * `condition`: the condition that the trigger **must satisfy**.
 * `value`: the value **required to check** the condition (for example, FormID for comparison).
-* `caster` (optional): specifies for **whom** the trigger will be triggered.
+* `caster`: specifies for **whom** the trigger will be triggered.
 * `TriggerFunctions`: information about **used features** in this trigger and their setting instances.
+* `disableOrigin`: whether to cast the triggered projectile or not (default: false).
 
 ## Trigger conditions
 
