@@ -42,7 +42,8 @@ This is an object whose **keys** are the **name** of the feature, and the **valu
     "condition": "BaseIsFormID",
     "value": "Skyrim.esm|0x1C789",
     "TriggerFunctions": {
-      "Homing": "key_cursor"
+      "Homing": "key_cursor",
+      "Multicast": "key_scatter"
     }
   }
 ]
