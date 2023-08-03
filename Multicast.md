@@ -25,20 +25,8 @@ _Spawn Group_ has following fields.
 * `posOffset`: an offset of Spawn Group **center** (default: [0,0,0]). See 2.
 * `normal`: a normal of resulting **plane** of _Spawn Group_ (default: [0,1,0], i.e. forward). See 3.
 * `xDepends`: determines whether the **vertical direction** of the _Spawn Group_ affects the resulting plane.
-* `shape`: a method of **placing** projectiles **in a plane**. See 4. This parameter can take these values. 
-  * `Single` (default): place the projectiles in the **center** of the _Spawn Group_.
-  * `HorizontalLine`: place projectiles in **horizontal line**.
-  * `VerticalLine`: place projectiles in **vertical line**.
-  * `Circle`: **arrange** projectiles in a **circle**.
-  * `HalfCircle`: **arrange** projectiles in a **half** of a circle.
-  * `FillSquare`: place projectiles **inside a square**.
-  * `FillCircle`: place projectiles **inside a circle**.
-  * `Sphere`: **arrange** projectiles by **sphere**.
+* `shape`: a method of **placing** projectiles **in a plane**. See 4. 
 * `rotation`: a method to **determine** _initial direction_ of placed projectiles. See 5. This parameter can take these values.
-  * `Parallel` (default): set **same** direction, as _Spawn Group_'s direction.
-  * `ToSight`: projectiles aimed **to** caster's **target**.
-  * `ToCenter`: projectiles are aimed **at the center** of the Spawn Group.
-  * `FromCenter`: projectiles are aimed **from the center** of the Spawn Group.
 * `posRnd`: the maximum value of the **random** projectile **position offset** for each axis (default: [0,0,0]). See 6.
 * `rotOffset`: a value that **added to** every calculated projectile **rotation** (default: [0,0,0]). See 7.
 * `rotRnd`: the maximum value of the **random** projectile **rotation offset** for each axis (default: [0,0]). See 8.
@@ -47,7 +35,27 @@ _Spawn Group_ has following fields.
   * `Every`: play sound for **every** projectile in the _Spawn Group_.
   * `None`: **do not play** sounds for the _Spawn Group_.
 
+### Spawn Group Shape
 
+After determining the Spawn Group plane, the projectiles are placed. This can be done in different ways.
+
+* `Single` (default): place the projectiles in the **center** of the _Spawn Group_.
+* `HorizontalLine`: place projectiles in **horizontal line**.
+* `VerticalLine`: place projectiles in **vertical line**.
+* `Circle`: **arrange** projectiles in a **circle**.
+* `HalfCircle`: **arrange** projectiles in a **half** of a circle.
+* `FillSquare`: place projectiles **inside a square**.
+* `FillCircle`: place projectiles **inside a circle**.
+* `Sphere`: **arrange** projectiles by **sphere**.
+
+### Spawn Group Rotation
+
+In different situations, it may be necessary to orient the projectiles differently. The direction may depend on the direction of the SP, on the position of the projectile and the center of the SP, on the target of the attacker, and so on. The following options are currently available.
+
+* `Parallel` (default): set **same** direction, as _Spawn Group_'s direction.
+* `ToSight`: projectiles aimed **to** caster's **target**.
+* `ToCenter`: projectiles are aimed **at the center** of the Spawn Group.
+* `FromCenter`: projectiles are aimed **from the center** of the Spawn Group.
 
 
 ## MulticastData
