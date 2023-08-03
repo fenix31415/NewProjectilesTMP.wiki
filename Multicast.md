@@ -21,31 +21,31 @@ The normal is **relative** to the _parallel direction_.
 You can **control** these steps using the settings. Don't worry, it's really hard to understand the first time. Programming is even harder. I advise you to **just experiment**. Start with the minimum number of settings. Change something, look at the result. Add settings **one by one** and you will understand what each of them does. Do not forget to **refer to the described algorithm** to make it easier to understand the settings.
 
 _Spawn Group_ has following fields.
-* `count`: number of projectiles in the Spawn Group (default: 1).
-* `posOffset`: an offset of Spawn Group center (default: [0,0,0]). See 2.
+* `count`: **number of projectiles** in the _Spawn Group_ (default: 1).
+* `posOffset`: an offset of Spawn Group **center** (default: [0,0,0]). See 2.
 * `normal`: a normal of resulting **plane** of _Spawn Group_ (default: [0,1,0], i.e. forward). See 3.
-* `xDepends`: determines whether the vertical direction of the _Spawn Group_ affects the resulting plane.
-* `shape`: a method of placing projectiles in a plane. See 4. This parameter can take these values. 
+* `xDepends`: determines whether the **vertical direction** of the _Spawn Group_ affects the resulting plane.
+* `shape`: a method of **placing** projectiles **in a plane**. See 4. This parameter can take these values. 
   * `Single` (default): place the projectiles in the **center** of the _Spawn Group_.
-  * `HorizontalLine`: place projectiles in horizontal line.
-  * `VerticalLine`: place projectiles in vertical line.
-  * `Circle`: arrange projectiles in a circle.
-  * `HalfCircle`: arrange projectiles in a half of a circle.
-  * `FillSquare`: place projectiles inside a square.
-  * `FillCircle`: place projectiles inside a circle.
-  * `Sphere`: arrange projectiles by sphere.
-* `rotation`: a method to determine initial direction of placed projectiles. See 5. This parameter can take these values.
-  * `Parallel` (default): set same direction, as _Spawn Group_'s direction.
-  * `ToSight`: projectiles aimed to caster's target.
-  * `ToCenter`: projectiles are aimed at the center of the Spawn Group.
-  * `FromCenter`: projectiles are aimed from the center of the Spawn Group.
-* `posRnd`: the maximum value of the random projectile position offset for each axis (default: [0,0,0]). See 6.
-* `rotOffset`: a value that added to every calculated projectile rotation (default: [0,0,0]). See 7.
-* `rotRnd`: the maximum value of the random projectile rotation offset for each axis (default: [0,0]). See 8.
-* `sound`: a method of playing sound in _Spawn Group_. This parameter can take these values.
-  * `Single` (default): play sound once for the _Spawn Group_.
-  * `Every`: play sound for every projectile in the _Spawn Group_.
-  * `None`: do not play sounds for the _Spawn Group_.
+  * `HorizontalLine`: place projectiles in **horizontal line**.
+  * `VerticalLine`: place projectiles in **vertical line**.
+  * `Circle`: **arrange** projectiles in a **circle**.
+  * `HalfCircle`: **arrange** projectiles in a **half** of a circle.
+  * `FillSquare`: place projectiles **inside a square**.
+  * `FillCircle`: place projectiles **inside a circle**.
+  * `Sphere`: **arrange** projectiles by **sphere**.
+* `rotation`: a method to **determine** _initial direction_ of placed projectiles. See 5. This parameter can take these values.
+  * `Parallel` (default): set **same** direction, as _Spawn Group_'s direction.
+  * `ToSight`: projectiles aimed **to** caster's **target**.
+  * `ToCenter`: projectiles are aimed **at the center** of the Spawn Group.
+  * `FromCenter`: projectiles are aimed **from the center** of the Spawn Group.
+* `posRnd`: the maximum value of the **random** projectile **position offset** for each axis (default: [0,0,0]). See 6.
+* `rotOffset`: a value that **added to** every calculated projectile **rotation** (default: [0,0,0]). See 7.
+* `rotRnd`: the maximum value of the **random** projectile **rotation offset** for each axis (default: [0,0]). See 8.
+* `sound`: a method of **playing sound** in _Spawn Group_. This parameter can take these values.
+  * `Single` (default): play sound **once** for the _Spawn Group_.
+  * `Every`: play sound for **every** projectile in the _Spawn Group_.
+  * `None`: **do not play** sounds for the _Spawn Group_.
 
 
 
