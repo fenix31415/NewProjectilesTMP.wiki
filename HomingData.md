@@ -13,9 +13,8 @@ An instance of settings is an **object** with the following fields.
   * `ConstAccel`: The projectile has a **limited acceleration**. In the `acceleration` field, specify **its value**.\
      The **higher** the value, the more accurate the projectile. Reasonable values: **5-50**.
 * `target` (optional): the **method** of capturing the target. The following values are available:
-  * Nearest: The projectile selects the **nearest** NPC.
-  * Hostile (default): The projectile selects the **nearest hostile** NPC.
-  * Cursor: The projectile selects the NPC **closest to the cursor** in the specified radius.\
+  * `Nearest`: The projectile selects the nearest NPC.
+  * `Cursor`: The projectile selects the NPC **closest to the cursor** in the specified radius.\
     Specify the radius in the `cursorAngle` field in **degrees**. Reasonable values: 5-15, maximum value: 90.
 
 ## Example
@@ -25,7 +24,7 @@ An instance of settings is an **object** with the following fields.
     "key_speed_slow": {
       "type": "ConstAccel",
       "acceleration": 5,
-      "target": "Hostile"
+      "target": "Nearest"
     },
     "key_speed_fast": {
       "type": "ConstSpeed",
