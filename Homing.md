@@ -12,14 +12,14 @@ An instance of settings is an **object** with the following fields.
      The **smaller** the value, the more accurate the projectile. Reasonable values: **2.5-5**.
   * `ConstAccel`: The projectile has a **limited acceleration**. In the `acceleration` field, specify **its value**.\
      The **higher** the value, the more accurate the projectile. Reasonable values: **5-50**.
-* `target` (optional): the **method** of capturing the target. The following values are available.
-  * `Nearest`: The projectile selects **the nearest** NPC.
+* `target` : the **method** of capturing the target. The following values are available.
+  * `Nearest` (default): The projectile selects **the nearest** NPC.
   * `Cursor`: The projectile selects **the closest to the cursor** NPC in the specified radius.\
     Specify the radius in the `cursorAngle` field in **degrees**. Reasonable values: 5-15, maximum value: 90.
 * `checkLOS`: is it necessary for the attacker to see the victim (default: false)
 * `aggressive`: filter on the aggressiveness of the target. It can be one of the following values.
   * `Aggressive`: choose only from currently aggressive targets.
-  * `Hostile`: choose only from hostile targets.
+  * `Hostile` (default): choose only from hostile targets.
   * `Any`: choose any target.
 
 ## Example
