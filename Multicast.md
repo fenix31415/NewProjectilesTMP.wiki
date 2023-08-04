@@ -25,8 +25,8 @@ _Spawn Group_ has following fields.
 * `posOffset`: an offset of Spawn Group **center** (default: [0,0,0]). See 2.
 * `normal`: a normal of resulting **plane** of _Spawn Group_ (default: [0,1,0], i.e. forward). See 3.
 * `xDepends`: determines whether the **vertical direction** of the _Spawn Group_ affects the resulting plane.
-* `shape`: a method of **placing** projectiles **in a plane**. See 4. 
-* `rotation`: a method to **determine** _initial direction_ of placed projectiles. See 5. This parameter can take these values.
+* `shape`: a [method](Multicast#spawn-group-shape) of **placing** projectiles **in a plane**. See 4. 
+* `rotation`: a [method](Multicast#spawn-group-rotation) to **determine** _initial direction_ of placed projectiles. See 5. This parameter can take these values.
 * `posRnd`: the maximum value of the **random** projectile **position offset** for each axis (default: [0,0,0]). See 6.
 * `rotOffset`: a value that **added to** every calculated projectile **rotation** (default: [0,0,0]). See 7.
 * `rotRnd`: the maximum value of the **random** projectile **rotation offset** for each axis (default: [0,0]). See 8.
