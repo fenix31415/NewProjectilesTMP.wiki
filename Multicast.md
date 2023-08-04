@@ -50,12 +50,12 @@ After determining the Spawn Group plane, the projectiles are placed. This can be
 
 ### Spawn Group Rotation
 
-In different situations, it may be necessary to orient the projectiles differently. The direction may depend on the direction of the SP, on the position of the projectile and the center of the _Spawn Group_, on the target of the attacker, and so on. The following options are currently available.
+In different situations, it may be necessary to orient the projectiles differently. The direction may depend on the direction of the _Spawn Group_, on the position of the projectile and the center of the _Spawn Group_, on the target of the attacker, and so on. The following options are currently available.
 
 * `Parallel` (default): set **same** direction, as _Spawn Group_'s direction.
 * `ToSight`: projectiles aimed **to** caster's **target**.
-* `ToCenter`: projectiles are aimed **at the center** of the Spawn Group.
-* `FromCenter`: projectiles are aimed **from the center** of the Spawn Group.
+* `ToCenter`: projectiles are aimed **at the center** of the _Spawn Group_.
+* `FromCenter`: projectiles are aimed **from the center** of the _Spawn Group_.
 
 
 ## MulticastData
