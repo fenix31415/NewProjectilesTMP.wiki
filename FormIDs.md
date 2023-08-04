@@ -1,7 +1,12 @@
-In many places, you will need to write the **FormID** of various forms (keyword, spell, projectile, etc). To make it easier to remember them, you can **associate** FormID with strings. This is done in the `"FormIDs"` map.
+In many places, you will need to write the **FormID** of various forms (keyword, spell, projectile, etc). 
+
+## FormID
+
+This is string of form "Plugin.ext|0xformid" (e.g. `FenixProjs.esp|0x801`). For Skyrim.esm and DLCs you can also use regular numbers.
 
 ## FormIDs map
 
+To make it easier to remember them, you can **associate** FormID with strings. This is done in the `"FormIDs"` map.\
 As keys, you specify a string that is **convenient for you** (it must start with `key_`), and as values - **FormID**.
 
 I suggest you to use this, because:
