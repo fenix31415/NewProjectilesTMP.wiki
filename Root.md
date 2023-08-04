@@ -30,6 +30,9 @@ You will often work with FormIDs when using this mod. To read about the format a
 
   "HomingData": { },
 
+  "MulticastSpawnGroups": { },
+  "MulticastData": { },
+
   "Triggers": [ ]
 }
 ```
