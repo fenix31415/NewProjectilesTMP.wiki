@@ -18,6 +18,10 @@ In the "[MulticastSpawnGroups](Multicast#multicastspawngroups)" section, you can
 
 In the "[MulticastData](Multicast#multicastdata)" section, you can configure the parameters for the `Multicast` _feature_.
 
+## EmittersData
+
+In the "[EmittersData](Emitters#emittersdata)" section, you can configure the parameters for the `Emitters` _feature_.
+
 ## FormIDs
 
 You will often work with FormIDs when using this mod. To read about the format and how to simplify this work, refer to the "[FormIDs](FormIDs)" section.
