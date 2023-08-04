@@ -17,3 +17,18 @@ In this field, you can specify the type of function you want to perform on proje
 * `AccelerateToMaxSpeed`: the function **accelerates** projectile from current to max speed.\
    In field `time` you can set the **time to accelerate** from the current speed to the max speed.
 * `destroyAfter`: Whether to **destroy** the projectile **after** function call (default: false).
+
+## Example
+
+```json
+"EmittersData": {
+  "key_emitter_1": {
+    "interval": 0.2,
+    "type": "NewProjType",
+    "NewProjsType": {
+      "Multicast": "key_spawn_fireball"
+    },
+    "destroyAfter": true
+  }
+}
+```
