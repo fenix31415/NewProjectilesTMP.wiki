@@ -76,3 +76,29 @@ It is possible to set targets for projectiles **evenly** among the detected targ
 * `Individual` (default): Find the target for each projectile **independently**. Often they will fly into the same enemy.
 * `Evenly`: first get all possible targets for the entire _Spawn Group_, and then aim each projectile **at random one** of them.
 
+## Example
+
+```
+"MulticastSpawnGroups": {
+  "key_shape": {
+    "count": 20,
+    "shape": "FillCircle",
+    "rotRnd": [1,1],
+    "size": 200,
+    "posOffset": [0, 0, 200]
+  }
+},
+
+"MulticastData": {
+  "key_multicast_1": [
+    {
+      "weapID": "Current",
+      "spawn_group": "key_shape",
+      "NewProjsType": {
+        "Homing": "key_speed_4",
+        "homing_detection": "Evenly"
+      }
+    }
+  ]
+}
+```
