@@ -78,7 +78,7 @@ It is possible to set targets for projectiles **evenly** among the detected targ
 
 ## Example
 
-```
+```json
 "MulticastSpawnGroups": {
   "key_shape": {
     "count": 20,
