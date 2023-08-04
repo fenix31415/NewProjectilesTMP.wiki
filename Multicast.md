@@ -4,7 +4,7 @@ Multicast itself is a **set of _Spawn Groups_**, for each of which a basic type 
 
 ## MulticastSpawnGroups
 
-This is a **map** in which **keys are strings** and values are _spawn groups_ objects. The keys are unique, you will use them in _Multicast Data_ to refer to the _Spawn Group_ you need. **Values are objects**, that describe a position, shape, rotations, etc. of the Spawn Group.
+This is a **map** in which **keys are strings** (starting with key_) and values are _spawn groups_ objects. The keys are unique, you will use them in _Multicast Data_ to refer to the _Spawn Group_ you need. **Values are objects**, that describe a position, shape, rotations, etc. of the Spawn Group.
 
 When creating a projectile, its type, initial position and initial direction are **known**. These are the original values for _Spawn Group_. To **create** the _Spawn Group_ content, the following steps occur:
 1. The _initial parameters_ are **determined**.\
