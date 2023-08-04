@@ -14,12 +14,14 @@ It is an **array** of objects with the following fields:
 
 There are some functions that can be used to check necessary conditions. One of the following:
 
-* `BaseIsFormID`: compare `value` with projectile's **base** FormID.
-* `EffectHasKwd`: check if projectile's spell has an **effect** with keyword with FormID = `value`.
-* `SpellHasKwd`: check if projectile's **spell** has keyword with FormID = `value`.
-* `CasterIsFormID`: compare `value` with projectile **caster** FormID.
-* `CasterBaseIsFormID`: compare `value` with projectile **caster's base** FormID.
-* `CasterHasKwd`: check if caster has **keyword** (either on base or in active effects) with FormID = `value`.
+* `BaseIsFormID`: compare `value` with the projectile's **base** FormID.
+* `EffectHasKwd`: check if the projectile's spell has an **effect** with keyword with FormID = `value`.
+* `SpellHasKwd`: check if the projectile's **spell** has keyword with FormID = `value`.
+* `CasterIsFormID`: compare `value` with the projectile **caster** FormID.
+* `CasterBaseIsFormID`: compare `value` with the projectile **caster's base** FormID.
+* `CasterHasKwd`: check if the caster has **keyword** (either on base or in active effects) with FormID = `value`.
+* `WeaponBaseIsFormID`: compare `value` with the bow's FormID.
+* `WeaponHasKwd`: check if the bow has **keyword** with FormID = `value`.
 
 ## Trigger caster
 
@@ -33,7 +35,12 @@ One of the following:
 ## TriggerFunctions
 
 Here you specify what should change in the projectile if the trigger conditions are passed.\
-This is an object whose **keys** are the **name** of the feature, and the **values** are an array (or single) of **keys** from the list of data instances of this object.
+This is an object whose **keys** are the **name** of the feature, and the **values** is **key** from the list of data instances of this object.
+
+There are also two other functions. They can change a variable using the specified number. They can add, multiply and set the value. Use `value` field to set it.
+
+* `Speed`: alter speed of the projectile.
+* `Range`: alter range of the projectile.
 
 ## Example
 
