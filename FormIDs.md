@@ -2,7 +2,11 @@ In many places, you will need to write the **FormID** of various forms (keyword,
 
 ## FormID
 
-This is **string** of form `Plugin.ext|0xformid` (e.g. `FenixProjs.esp|0x801`). For Skyrim.esm and DLCs you can also use regular **hex** numbers.
+This is **string** of form `Plugin.ext|0xformid`. For Skyrim.esm and DLCs you can also use regular **hex** numbers.
+
+### Example
+
+`"FenixProjs.esp|0x801"`
 
 ## FormIDs map
 
