@@ -7,7 +7,7 @@ This is a map where keys are **strings** (starting with `key_`) and values are *
 An instance of settings is an **object** with the following fields.
 
 * `interval`: function call interval.
-* `type`: a function to call. 
+* `type`: a [function](Emitters#emitter-type) to call. 
 
 ### Emitter Type
 
