@@ -63,11 +63,12 @@ In different situations, it may be necessary to orient the projectiles different
 This is a map where keys are strings (starting with `key_`) and values are instances of settings for this feature. The key **identifies** the settings instance. In the [Triggers](riggers) section, you can specify the instance of settings you need **using this key**. An instance of settings is an **array** of objects (single _Spawn Data_ may consists of several _Spawn Groups_) with the following fields.
 
 * `spawn_group`: a **key** of the _Spawn Group_ from [MulticastSpawnGroups](Multicast#multicastspawngroups).
-* `NewProjsType` (optional): a set of **new features** that need to be applied to new projectiles. Has same fields as in [TriggerFunctions](Triggers#triggerfunctions).
+* `NewProjsType` (optional): a set of **new features** that need to be applied to new projectiles.\
+Has same fields as in [TriggerFunctions](Triggers#triggerfunctions).
 
 ### Weapon or Spell
 
-To cast a projectile, you need to know whether it is an **arrow or a magic** projectile. To do this, there are fields `weapID`, `arrowID`, `spellID`. It can contains `FormID`, as well as value `"Current"`, which means "use initial spell/arrow of the _Spawn Group_". Only one of the `weapID` or `spellID` should be defined. **Make sure** that if you use `"Current"` for `spellID`, then _Spawn Group_ has initial **spell** (i.e. it is triggered by spell casted). Same for `weapID`. `arrowID` is **optional**, default is `"Current"`.
+To cast a projectile, you need to know whether it is an **arrow or a magic** projectile. To do this, there are fields `weapID`, `arrowID`, `spellID`. It can contains _FormID_, as well as value `"Current"`, which means "use initial spell/arrow of the _Spawn Group_". Only one of the `weapID` or `spellID` should be defined. **Make sure** that if you use `"Current"` for `spellID`, then _Spawn Group_ has initial **spell** (i.e. it is triggered by spell casted). Same for `weapID`. `arrowID` is **optional**, default is `"Current"`.
 
 ### Homing + Multicast
 
