@@ -16,7 +16,7 @@ In this field, you can specify the type of function you want to perform on proje
 
 * `NewProjType`: the function calls triggers. In field `NewProjsType` you can set them.
 * `AccelerateToMaxSpeed`: the function accelerates projectile from current to max speed.\
-   In field `time` you can set time to accelerate from current speed to max speed.
+   In field `time` you can set the time to accelerate from the current speed to the max speed.
 * `destroyAfter`: Whether to destroy the projectile after function call (default: false).
 
 
