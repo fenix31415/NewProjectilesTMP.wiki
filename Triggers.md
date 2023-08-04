@@ -4,10 +4,10 @@ Every time a new projectile appears in the game, it passes the **triggers condit
 
 It is an **array** of objects with the following fields:
 
-* `condition`: the condition that the trigger **must satisfy**.
+* `condition`: the [condition](Triggers#trigger-conditions) that the trigger **must satisfy**.
 * `value`: the value **required to check** the condition (for example, FormID for comparison).
-* `caster`: specifies for **whom** the trigger will be triggered.
-* `TriggerFunctions`: information about **used features** in this trigger and their setting instances.
+* `caster`: specifies for [whom](Triggers#trigger-caster) the trigger will be triggered.
+* `TriggerFunctions`: [information](Triggers#triggerfunctions) about **used features** in this trigger and their setting instances.
 * `disableOrigin`: whether to cast the triggered projectile or not (default: false).
 
 ## Trigger conditions
