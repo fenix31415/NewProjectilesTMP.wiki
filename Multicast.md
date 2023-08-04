@@ -4,7 +4,7 @@ Multicast itself is a **set of _Spawn Groups_**, for each of which a basic type 
 
 ## MulticastSpawnGroups
 
-This is a **map** in which **keys are strings** (starting with key_) and values are _spawn groups_ objects. The keys are unique, you will use them in _Multicast Data_ to refer to the _Spawn Group_ you need. **Values are objects**, that describe a position, shape, rotations, etc. of the Spawn Group.
+This is a **map** in which **keys are strings** (starting with `key_`) and values are _spawn groups_ objects. The keys are unique, you will use them in _Multicast Data_ to refer to the _Spawn Group_ you need. **Values are objects**, that describe a position, shape, rotations, etc. of the Spawn Group.
 
 When creating a projectile, its type, initial position and initial direction are **known**. These are the original values for _Spawn Group_. To **create** the _Spawn Group_ content, the following steps occur:
 1. The _initial parameters_ are **determined**.\
@@ -59,4 +59,20 @@ In different situations, it may be necessary to orient the projectiles different
 
 
 ## MulticastData
+
+This is a map where keys are strings (starting with `key_`) and values are instances of settings for this feature. The key **identifies** the settings instance. In the [Triggers](riggers) section, you can specify the instance of settings you need **using this key**. An instance of settings is an **array** of objects (single _Spawn Data_ may consists of several _Spawn Groups_) with the following fields.
+
+* `spawn_group`: a **key** of the _Spawn Group_ from `MulticastSpawnGroups`.
+* `NewProjsType` (optional): a set of **new features** that need to be applied to new projectiles. Has same fields as in `TriggerFunctions`.
+
+### Weapon or Spell
+
+To cast a projectile, you need to know whether it is an **arrow or a magic** projectile. To do this, there are fields `weapID`, `arrowID`, `spellID`. It can contains `FormID`, as well as value `"Current"`, which means "use initial spell/arrow of the _Spawn Group_". Only one of the `weapID` or `spellID` should be defined. **Make sure** that if you use `"Current"` for `spellID`, then _Spawn Group_ has initial **spell** (i.e. it is triggered by spell casted). Same for `weapID`. `arrowID` is **optional**, default is `"Current"`.
+
+### Homing + Multicast
+
+It is possible to set targets for projectiles **evenly** among the detected targets. If field `Homing` is defined inside `NewProjsType`, the object can contain field `homing_detection`. It defines the method of setting targets.
+
+* `Individual` (default): Find the target for each projectile **independently**. Often they will fly into the same enemy.
+* `Evenly`: first get all possible targets for the entire _Spawn Group_, and then aim each projectile **at random one** of them.
 
