@@ -1,4 +1,4 @@
-It is possible to call a function every time interval. At the moment, you can change the projectile speed, as well as call all the functions from the `Triggers` section. You cannot perform two functions at different time intervals. At the moment, each projectile can perform one function once in a specified amount of time.
+It is possible to **call a function** every time interval. At the moment, you can change the projectile speed, as well as call all the functions from the [Triggers](Triggers) section. You cannot perform two functions at different time intervals. At the moment, each projectile can perform one function once in a specified amount of time.
 
 ## EmittersData
 
@@ -6,9 +6,8 @@ This is a map where keys are **strings** (starting with `key_`) and values are *
 
 An instance of settings is an **object** with the following fields.
 
-* `interval`: function launch interval.
+* `interval`: function call interval.
 * `type`: a function to call. 
-
 
 ### Emitter Type
 
