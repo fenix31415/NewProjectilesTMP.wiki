@@ -10,9 +10,17 @@ In the "[triggers](triggers)" section, you can specify the **conditions** under 
 
 In the "[HomingData](Homing#homingdata)" section, you can configure the parameters for the `Homing` _feature_.
 
+## MulticastSpawnGroups
+
+In the "[MulticastSpawnGroups](Multicast#multicastspawngroups)" section, you can configure the _Spawn Groups_ for the [MulticastData](Multicast#multicastdata).
+
+## MulticastData
+
+In the "[MulticastData](Multicast#multicastdata)" section, you can configure the parameters for the `Multicast` _feature_.
+
 ## FormIDs
 
-You will often work with FormIDs when using this mod. To simplify this work, refer to the "[FormIDs](FormIDs)" section.
+You will often work with FormIDs when using this mod. To read about the format and how to simplify this work, refer to the "[FormIDs](FormIDs)" section.
 
 ## Example
 
