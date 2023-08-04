@@ -1,0 +1,23 @@
+It is possible to call a function every time interval. At the moment, you can change the projectile speed, as well as call all the functions from the `Triggers` section. You cannot perform two functions at different time intervals. At the moment, each projectile can perform one function once in a specified amount of time.
+
+## EmittersData
+
+This is a map where keys are **strings** (starting with `key_`) and values are **instances of settings** for this feature. The key **identifies** the settings instance. In the [Triggers](Triggers) section, you can specify the instance of settings you need **using this key**.
+
+An instance of settings is an **object** with the following fields.
+
+* `interval`: function launch interval.
+* `type`: a function to call. 
+
+
+### Emitter Type
+
+In this field, you can specify the type of function you want to perform on projectile. The field has the following values.
+
+* `NewProjType`: the function calls triggers. In field `NewProjsType` you can set them.
+* `AccelerateToMaxSpeed`: the function accelerates projectile from current to max speed.\
+   In field `time` you can set time to accelerate from current speed to max speed.
+* `destroyAfter`: Whether to destroy the projectile after function call (default: false).
+
+
+
