@@ -23,15 +23,6 @@ Functions can be one of the following:
 * `WeaponBaseIsFormID`: compare `value` with the bow's FormID.
 * `WeaponHasKwd`: check if the bow has **keyword** with FormID = `value`.
 
-## Trigger caster
-
-In addition to the condition functions, you can check whether the NPC or Player casts. You can make the trigger execute only for the player or only for the NPC. Thus, you can use one projectile in different ways for the NPC and the player.
-
-One of the following:
-* `Both` (default): trigger is not ignored.
-* `Player`: trigger is ignored if the caster is an NPC.
-* `NPC`: trigger is ignored if the caster is the Player.
-
 ## TriggerFunctions
 
 Here you specify what should change in the projectile if the trigger conditions are passed.\
@@ -48,12 +39,14 @@ There are also two other functions. They can change a variable using the specifi
 ```json
 "Triggers": [
   {
-    "condition": "BaseIsFormID",
-    "value": "Skyrim.esm|0x1C789",
+    "conditions": {
+      "Hand": "Both",
+      "BaseIsFormID": "0x7"
+    },
     "TriggerFunctions": {
-      "Homing": "key_cursor",
-      "Multicast": "key_scatter"
-    }
+      "Multicast": "key_MC_fireball"
+    },
+    "disableOrigin": true
   }
 ]
 ```
