@@ -27,6 +27,7 @@ Functions can be one of the following:
 
 Here you specify what should change in the projectile if the trigger conditions are passed.\
 This is an object whose **keys** are the **name** of the feature, and the **values** is **key** from the list of data instances of this object.\
+Use `HomingRotate` to just set initial direction to desired target and `Homing` to make projectile homing.\
 The value can also have the value `"Disable"`. In this case, the corresponding feature will be disabled when the trigger is called.
 
 There are also two other functions. They can change a variable using the specified number. They can add, multiply and set the value. Use `value` field to set it.
