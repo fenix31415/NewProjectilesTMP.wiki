@@ -22,6 +22,10 @@ In the "[MulticastData](Multicast#multicastdata)" section, you can configure the
 
 In the "[EmittersData](Emitters#emittersdata)" section, you can configure the parameters for the `Emitters` _feature_.
 
+## FollowersData
+
+In the "[FollowersData](Followers#followersdata)" section, you can configure the parameters for the `Follower` _feature_.
+
 ## FormIDs
 
 You will often work with FormIDs when using this mod. To read about the format and how to simplify this work, refer to the "[FormIDs](FormIDs)" section.
