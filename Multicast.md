@@ -23,6 +23,7 @@ You can **control** these steps using the settings. Don't worry, it's really har
 _Spawn Group_ has following fields.
 * `count`: **number of projectiles** in the _Spawn Group_ (default: 1).
 * `posOffset`: an offset of Spawn Group **center** (default: [0,0,0]). See 2.
+* `origin`: a name of `node` of the origin. If empty, initial pos is used (default: ""). See 2.
 * `normal`: a normal of resulting **plane** of _Spawn Group_ (default: [0,1,0], i.e. forward). See 3.
 * `xDepends`: determines whether the **vertical direction** of the _Spawn Group_ affects the resulting plane.
 * `shape`: a [method](Multicast#spawn-group-shape) of **placing** projectiles **in a plane**. See 4. 
