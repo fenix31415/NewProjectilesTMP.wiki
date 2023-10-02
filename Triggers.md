@@ -4,16 +4,16 @@ Every time a new projectile appears in the game, it passes the **triggers condit
 
 It is an **array** of objects with the following fields:
 
-* `condition`: the [condition](Triggers#trigger-conditions) that the trigger **must satisfy**.
-* `value`: the value **required to check** the condition (for example, FormID for comparison).
-* `caster`: specifies for [whom](Triggers#trigger-caster) the trigger will be triggered.
+* `conditions`: an object of [conditions](Triggers#trigger-conditions) that the trigger **must satisfy**.
 * `TriggerFunctions`: [information](Triggers#triggerfunctions) about **used features** in this trigger and their setting instances.
 * `disableOrigin`: whether to cast the triggered projectile or not (default: false).
 
 ## Trigger conditions
 
-There are some functions that can be used to check necessary conditions. One of the following:
+Every key-value pair represents a condition. Key is a name of the condition, value -- the value that is needed to the condition.
+Functions can be one of the following:
 
+* `Hand`: compare `value` with the **casting source** .
 * `BaseIsFormID`: compare `value` with the projectile's **base** FormID.
 * `EffectHasKwd`: check if the projectile's spell has an **effect** with keyword with FormID = `value`.
 * `SpellHasKwd`: check if the projectile's **spell** has keyword with FormID = `value`.
