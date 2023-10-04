@@ -6,9 +6,8 @@ This is a map where keys are **strings** (starting with `key_`) and values are *
 
 An instance of settings is an **object** with the following fields.
 
-* `center`: type of the origin of the shape. Can be one of follows:
-  * `Node`: the origin is the caster's given node. In `node` property set node name.
-  * `Point`: the origin is an offset from the caster position. In `point` property set an offset.
+* `origin`: a name of `node` of the origin. If empty, initial cast pos is used (default: "").
+* `posOffset`: an offset of Spawn Group **center**, relative to origin (default: [0,0,0]).
 * `shape` : a shape of the figure.
   * `Single`: just use origin as target point.
   * `Circle`: use one of spots on a circle.\
