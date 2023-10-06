@@ -7,7 +7,11 @@ This is a map where keys are **strings** (starting with `key_`) and values are *
 An instance of settings is an **object** with the following fields.
 
 * `interval`: function call interval.
-* `type`: a [function](Emitters#emitter-type) to call. 
+* `type`: a [function](Emitters#emitter-type) to call.
+* `limited`: does **number of calls** is limited (default: false). If true, use following keys to configure:
+  * `count`: a number of calls (default: 1).
+  * `destroyAfter`: whether to **destroy** the projectile **after** the last call (default: false).
+
 
 ### Emitter Type
 
@@ -16,7 +20,6 @@ In this field, you can specify the type of function you want to perform on proje
 * `NewProjType`: the function calls **triggers**. In field `NewProjsType` you can set them.
 * `AccelerateToMaxSpeed`: the function **accelerates** projectile from current to max speed.\
    In field `time` you can set the **time to accelerate** from the current speed to the max speed.
-* `destroyAfter`: Whether to **destroy** the projectile **after** function call (default: false).
 
 ## Example
 
