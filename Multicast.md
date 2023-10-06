@@ -64,8 +64,7 @@ In different situations, it may be necessary to orient the projectiles different
 This is a map where keys are strings (starting with `key_`) and values are instances of settings for this feature. The key **identifies** the settings instance. In the [Triggers](riggers) section, you can specify the instance of settings you need **using this key**. An instance of settings is an **array** of objects (single _Spawn Data_ may consists of several _Spawn Groups_) with the following fields.
 
 * `spawn_group`: a **key** of the _Spawn Group_ from [MulticastSpawnGroups](Multicast#multicastspawngroups).
-* `NewProjsType` (optional): a set of **new features** that need to be applied to new projectiles.\
-Has same fields as in [TriggerFunctions](Triggers#triggerfunctions).
+* `TriggerFunctions` (optional): [functions](Triggers#triggerfunctions) to call on every created projectile.
 
 ### Weapon or Spell
 
@@ -73,7 +72,7 @@ To cast a projectile, you need to know whether it is an **arrow or a magic** pro
 
 ### Homing + Multicast
 
-It is possible to set targets for projectiles **evenly** among the detected targets. If field `Homing` is defined inside `NewProjsType`, the object can contain field `homing_detection`. It defines the method of setting targets.
+It is possible to set targets for projectiles **evenly** among the detected targets. If field `Homing` is defined inside `TriggerFunctions`, the object can contain field `HomingDetection`. It defines the method of setting targets.
 
 * `Individual` (default): Find the target for each projectile **independently**. Often they will fly into the same enemy.
 * `Evenly`: first get all possible targets for the entire _Spawn Group_, and then aim each projectile **at random one** of them.
