@@ -23,6 +23,14 @@ Functions can be one of the following:
 * `WeaponBaseIsFormID`: compare `value` with the bow's FormID.
 * `WeaponHasKwd`: check if the bow has **keyword** with FormID = `value`.
 
+Also it is possible to run triggers as **event callbacks**. In `conditions` object add boolean _key_(s) with **event**(s) **name**(s). This trigger runs only when one of the events occurs. Events can be one of the following:
+* `Swing`: triggers when an actor get _weaponSwing_ **anim event**.
+* `HitMelee`: triggers when an actor **hits someone**.
+* `HitProjectile`: triggers when an actor hits someone with projectile.
+* `Cast`: triggers when an actor casts a spell.
+* `EffectStart`: triggers when an actor get applied an effect.
+
+
 ## TriggerFunctions
 
 Here you specify what should change in the projectile if the trigger conditions are passed.\
