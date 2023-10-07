@@ -6,33 +6,23 @@ Multicast itself is a **set of _Spawn Groups_**, for each of which a basic type 
 
 This is a **map** in which **keys are strings** (starting with `key_`) and values are _spawn groups_ objects. The keys are unique, you will use them in _Multicast Data_ to refer to the _Spawn Group_ you need. **Values are objects**, that describe a position, shape, rotations, etc. of the Spawn Group.
 
-When creating a projectile, its type, initial position and initial direction are **known**. These are the initial values for _Spawn Group_'s [figure](Position-Pattern#figure). To **create** the _Spawn Group_ content, the following steps occur:
-1. The _initial parameters_ are **determined**.\
-The _center_ of the _Spawn Group_ is the initial position of the projectile, the _parallel direction_ of the _Spawn Group_ is the initial direction of the projectile.
-2. The _Spawn Group_ _center_ is **shifted** by the specified offset.
-3. The plane in which the projectiles will be placed is determined: this is the plane with the calculated _center_ and the **specified normal**.\
-The normal is **relative** to the _parallel direction_.
-4. Projectiles are placed according to the **figure** in the resulting **plane**, as well as figure rotation.
-5. The **initial direction** of the projectiles is determined.
-6. The **positions** of the projectiles change by a **random** amount.
-7. An **offset is added** to each **direction**.
-8. Each **direction** changes by a **random** amount.
+Spawn group is a [pattern](Position-Pattern#pattern) and some other settings.
+
+When creating a projectile, its type, initial position and initial direction are **known**. These are the initial values for _Spawn Group_'s [pattern](Position-Pattern#figure). To **create** the _Spawn Group_, the following steps occur:
+1. [Pattern points](Position-Pattern#pattern) are defined.
+2. The **initial direction** of the projectiles is determined.
+3. The **positions** of the projectiles change by a **random** amount.
+4. An **offset is added** to each **direction**.
+5. Each **direction** changes by a **random** amount.
 
 You can **control** these steps using the settings. Don't worry, it's really hard to understand the first time. Programming is even harder. I advise you to **just experiment**. Start with the minimum number of settings. Change something, look at the result. Add settings **one by one** and you will understand what each of them does. Do not forget to **refer to the described algorithm** to make it easier to understand the settings.
 
 _Spawn Group_ has following fields.
-* `count`: **number of projectiles** in the _Spawn Group_ (default: 1).
-* `origin`: a name of `node` of the origin. If empty, initial cast pos is used (default: ""). See 2.
-* `posOffset`: an offset of Spawn Group **center**, relative to origin (default: [0,0,0]). See 2.
-* `normal`: a normal of resulting **plane** of _Spawn Group_ (default: [0,1,0], i.e. forward). See 3.
-* `xDepends`: determines whether the **vertical direction** of the _Spawn Group_ affects the resulting plane.
-* `shape`: a [method](Multicast#spawn-group-shape) of **placing** projectiles **in a plane**. See 4. 
-* `planeRotate`: an angle to **rotate** a figure (default: 0). See 4.
-* `rotation`: a [method](Multicast#spawn-group-rotation) to **determine** _initial direction_ of placed projectiles. See 5. This parameter can take these values.
-* `posRnd`: the maximum value of the **random** projectile **position offset** for each axis (default: [0,0,0]). See 6.
-* `rotOffset`: a value that **added to** every calculated projectile **rotation** (default: [0,0,0]). See 7.
-* `rotRnd`: the maximum value of the **random** projectile **rotation offset** for each axis (default: [0,0]). See 8.
-* `sound`: a method of **playing sound** in _Spawn Group_. This parameter can take these values.
+* `rotation`: a [method](Multicast#spawn-group-rotation) to **determine** _initial direction_ of placed projectiles. See 2.
+* `posRnd`: the maximum value of the **random** projectile **position offset** for each axis (default: [0,0,0]). See 3.
+* `rotOffset`: a value that **added to** every calculated projectile **rotation** (default: [0,0,0]). See 4.
+* `rotRnd`: the maximum value of the **random** projectile **rotation offset** for each axis (default: [0,0]). See 5.
+* `sound`: a method of **playing sound** in a _Spawn Group_. This parameter can take these values.
   * `Single` (default): play sound **once** for the _Spawn Group_.
   * `Every`: play sound for **every** projectile in the _Spawn Group_.
   * `None`: **do not play** sounds for the _Spawn Group_.
