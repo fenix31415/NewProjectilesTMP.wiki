@@ -3,7 +3,7 @@ At the moment, the following features works with figures:
 * [MultiCast](MultiCast): placing new projectiles at points on the figure.
 * [Followers](Followers): following projectiles to points on the figure.
 
-# Figure
+## Figure
 
 This is an object with the following fields.
 
@@ -12,7 +12,7 @@ This is an object with the following fields.
 * `size`: some figures have a custom size.
 * `planeRotate`: an angle to **rotate** a figure (default: 0). It rotates relative to its direction.
 
-## Figure Shape
+### Figure Shape
 
 The points can be located in the following patterns.
 
