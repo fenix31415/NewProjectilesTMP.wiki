@@ -1,4 +1,4 @@
-This feature will allow you to launch **multiple projectiles**. All projectiles is divided by _Spawn Group_. All projectiles of the same group of the same type make up some kind of figure, and the same settings of the initial position, initial angle, spread, etc. also apply to them.
+This feature will allow you to launch **multiple projectiles**. All projectiles is divided by _Spawn Group_. All projectiles of the same group of the same type make up some kind of [figure](Position-Pattern#figure), and the same settings of the initial position, initial angle, spread, etc. also apply to them.
 
 Multicast itself is a **set of _Spawn Groups_**, for each of which a basic type of projectile is defined, as well as new types, if necessary.
 
@@ -6,7 +6,7 @@ Multicast itself is a **set of _Spawn Groups_**, for each of which a basic type 
 
 This is a **map** in which **keys are strings** (starting with `key_`) and values are _spawn groups_ objects. The keys are unique, you will use them in _Multicast Data_ to refer to the _Spawn Group_ you need. **Values are objects**, that describe a position, shape, rotations, etc. of the Spawn Group.
 
-When creating a projectile, its type, initial position and initial direction are **known**. These are the original values for _Spawn Group_. To **create** the _Spawn Group_ content, the following steps occur:
+When creating a projectile, its type, initial position and initial direction are **known**. These are the initial values for _Spawn Group_'s [figure](Position-Pattern#figure). To **create** the _Spawn Group_ content, the following steps occur:
 1. The _initial parameters_ are **determined**.\
 The _center_ of the _Spawn Group_ is the initial position of the projectile, the _parallel direction_ of the _Spawn Group_ is the initial direction of the projectile.
 2. The _Spawn Group_ _center_ is **shifted** by the specified offset.
