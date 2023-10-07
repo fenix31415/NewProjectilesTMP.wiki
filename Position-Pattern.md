@@ -3,6 +3,16 @@ At the moment, the following features works with figures:
 * [MultiCast](MultiCast): **placing** new projectiles at points on the figure.
 * [Followers](Followers): **following** projectiles to points on the figure.
 
+Following steps are performed.
+
+1. The _initial parameters_ are **set**.
+2. The pattern _center_ is either **node** position or **initial** center.
+3. The pattern _center_ is **shifted** by the specified offset.
+4. The plane of pattern is determined. This is the plane with the calculated _center_ and the **specified normal**.\
+The normal is **relative** to the initial direction.
+5. Points are placed according to the **figure**, positioned in the resulting **plane**.
+6. The points are rotated along the normal to the plane at a given angle.
+
 ## Pattern
 
 This is an object with the following fields.
