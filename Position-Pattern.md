@@ -1,9 +1,21 @@
-Some of the features work with _shapes_. This is a **set of points** placed in space. The points are located **relative** to the starting point and the direction of the figure.\
+Some of the features work with _patterns_. This is a **set of points** placed in space. The points are located **relative** to the starting point and the direction of the figure.\
 At the moment, the following features works with figures:
-* [MultiCast](MultiCast): placing new projectiles at points on the figure.
-* [Followers](Followers): following projectiles to points on the figure.
+* [MultiCast](MultiCast): **placing** new projectiles at points on the figure.
+* [Followers](Followers): **following** projectiles to points on the figure.
 
-## Figure
+## Pattern
+
+This is an object with the following fields.
+
+* `Figure`: set the **initial** [figure](Position-Pattern#figure). Then it will be moved/rotated.
+* `origin`: **Center** of the pattern is either a node (set its name in this property) or casting position/projectile position/caster position/etc (set "" for this) (default: "").
+* `posOffset`: an offset of the **pattern center** from the `origin` (default: [0,0,0]).
+* `normal`: a normal of **plane** of pattern, relative to initial direction (default: [0,1,0], i.e. forward).
+* `xDepends`: determines whether the **vertical direction** of the pattern affects the resulting plane.
+* `planeRotate`: an angle to **rotate** a figure **along** the resulting **plane** (default: 0).
+
+
+### Figure
 
 This is an object with the following fields.
 
@@ -11,7 +23,7 @@ This is an object with the following fields.
 * `count`: **number of points** in the figure (default: 1).
 * `size`: some figures have a custom size.
 
-### Figure Shape
+#### Figure Shape
 
 The points can be located in the following patterns.
 
