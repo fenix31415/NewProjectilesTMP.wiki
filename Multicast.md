@@ -37,19 +37,6 @@ _Spawn Group_ has following fields.
   * `Every`: play sound for **every** projectile in the _Spawn Group_.
   * `None`: **do not play** sounds for the _Spawn Group_.
 
-### Spawn Group Shape
-
-After determining the Spawn Group plane, the projectiles are placed. This can be done in different ways.
-
-* `Single` (default): place the projectiles in the **center** of the _Spawn Group_.
-* `HorizontalLine`: place projectiles in **horizontal line**.
-* `VerticalLine`: place projectiles in **vertical line**.
-* `Circle`: **arrange** projectiles in a **circle**.
-* `HalfCircle`: **arrange** projectiles in a **half** of a circle.
-* `FillSquare`: place projectiles **inside a square**.
-* `FillCircle`: place projectiles **inside a circle**.
-* `Sphere`: **arrange** projectiles by **sphere**.
-
 ### Spawn Group Rotation
 
 In different situations, it may be necessary to orient the projectiles differently. The direction may depend on the direction of the _Spawn Group_, on the position of the projectile and the center of the _Spawn Group_, on the target of the attacker, and so on. The following options are currently available.
