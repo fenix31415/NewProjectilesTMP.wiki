@@ -1,4 +1,4 @@
-Some of the features work with _shapes_. This is a set of points placed in space. The points are located relative to the starting point and the direction of the figure. At the moment, the [MultiCast](MultiCast) (placing new projectiles at points on the figure) and [Following](Following) (following projectiles to points on the figure) features work with the figures.
+Some of the features work with _shapes_. This is a set of points placed in space. The points are located relative to the starting point and the direction of the figure. At the moment, the [MultiCast](MultiCast) (placing new projectiles at points on the figure) and [Followers](Followers) (following projectiles to points on the figure) features work with the figures.
 
 # Figure
 
