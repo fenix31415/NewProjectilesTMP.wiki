@@ -12,7 +12,7 @@ The _center_ of the _Spawn Group_ is the initial position of the projectile, the
 2. The _Spawn Group_ _center_ is **shifted** by the specified offset.
 3. The plane in which the projectiles will be placed is determined: this is the plane with the calculated _center_ and the **specified normal**.\
 The normal is **relative** to the _parallel direction_.
-4. Projectiles are placed according to the **figure** in the resulting **plane**.
+4. Projectiles are placed according to the **figure** in the resulting **plane**, as well as figure rotation.
 5. The **initial direction** of the projectiles is determined.
 6. The **positions** of the projectiles change by a **random** amount.
 7. An **offset is added** to each **direction**.
@@ -27,6 +27,7 @@ _Spawn Group_ has following fields.
 * `normal`: a normal of resulting **plane** of _Spawn Group_ (default: [0,1,0], i.e. forward). See 3.
 * `xDepends`: determines whether the **vertical direction** of the _Spawn Group_ affects the resulting plane.
 * `shape`: a [method](Multicast#spawn-group-shape) of **placing** projectiles **in a plane**. See 4. 
+* `planeRotate`: an angle to **rotate** a figure. See 4.
 * `rotation`: a [method](Multicast#spawn-group-rotation) to **determine** _initial direction_ of placed projectiles. See 5. This parameter can take these values.
 * `posRnd`: the maximum value of the **random** projectile **position offset** for each axis (default: [0,0,0]). See 6.
 * `rotOffset`: a value that **added to** every calculated projectile **rotation** (default: [0,0,0]). See 7.
