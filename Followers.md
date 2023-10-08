@@ -11,6 +11,7 @@ An instance of settings is an **object** with the following fields.
 * `Pattern`: a [pattern](Position-Pattern#pattern) settings.
 * `rounding`: should the projectile just **follow** the point or **fly around** it. Set radius in `roundingR` property.
 * `instant`: determines whether the projectile is **glued** to target point or follows it (default: false).
+* `noCollision`: determines whether the projectile collides with anything (default: true).
 
 ## Example
 
