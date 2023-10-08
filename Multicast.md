@@ -17,7 +17,7 @@ When creating a projectile, its type, initial position and initial direction are
 
 You can **control** these steps using the settings. Don't worry, it's really hard to understand the first time. Programming is even harder. I advise you to **just experiment**. Start with the minimum number of settings. Change something, look at the result. Add settings **one by one** and you will understand what each of them does. Do not forget to **refer to the described algorithm** to make it easier to understand the settings.
 
-_Spawn Group_ settings is an **object** with the following fields.
+_Spawn Group_ settings instance is an **object** with the following fields.
 * `Pattern`: a [pattern](Position-Pattern#pattern) settings. See 1.
 * `rotation`: a [method](Multicast#spawn-group-rotation) to **determine** _initial direction_ of placed projectiles. See 2.
 * `posRnd`: the maximum value of the **random** projectile **position offset** for each axis (default: [0,0,0]). See 3.
