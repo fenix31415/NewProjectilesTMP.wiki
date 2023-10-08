@@ -10,7 +10,8 @@ An instance of settings is an **object** with the following fields.
 
 * `Pattern`: a [pattern](Position-Pattern#pattern) settings.
 * `rounding`: should the projectile just **follow** the point or **fly around** it. Set radius in `roundingR` property.
-* `instant`: determines whether the projectile is **glued** to target point or follows it (default: false).
+* `speed`: speed mult. Range: 0 - 20. Tweaks following **moving & rotation** speed.\
+Set 0 to make projectile instant: it fill be **glued** to target point (default: 1).
 * `collision`: determines who the projectile **collides** with. One of the following:
   * `Actor` (default): collides only with actors.
   * `None`: collides with nothing.
