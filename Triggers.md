@@ -1,4 +1,4 @@
-Every time a new projectile appears in the game, it is checked against the **triggers conditions**. If the trigger passes the test, it **modifies** the projectile parameters, **changes** the projectile type, **call** function according to the **data** in `TriggerFunctions`. If several triggers pass the test, then their functions are all **applied**, but the result depends on the feature used. For example, if two triggers use the Homing feature, then the result of the latter is applied. If both triggers use the Multicast feature, then both MultiCasts happens.
+Every time a new projectile appears in the game, it is checked against the **triggers conditions**. If the trigger passed the test, it **modifies** the projectile parameters, **changes** the projectile type, **call** function according to the **data** in `TriggerFunctions`. If several triggers pass the test, then their functions are all **applys**, but the result depends on the feature used. For example, if two triggers use the Homing feature, then the result of the latter is applies. If both triggers use the Multicast feature, then both MultiCasts happens.
 
 ## Triggers
 
