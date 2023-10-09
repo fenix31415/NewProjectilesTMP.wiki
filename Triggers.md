@@ -37,9 +37,9 @@ In the `TriggerFunctions` section , you specify what should change in the projec
 This is an object whose **keys** are the **name** of the feature, and the **values** is **key** from the list of data instances of this object.\
 In `HomingRotate` field configure only initial direction on target (pass [HomingData](Homing#homingdata) instance key).\
 To make projectile homing, use `Homing` field instead (pass [HomingData](Homing#homingdata) instance key too).\
-The value can also have the value `"Disable"`. In this case, the corresponding feature will be disabled when the trigger is called.
+The function `value` can also be `"Disable"`. In this case, the corresponding feature will be disabled when the trigger is called.
 
-There are also two other functions. They can change a variable using the specified number. They can add, multiply and set the value. Use `value` field to set it.
+There are also two other functions. They can change some variable using the specified number. They can add, multiply and set the value. Use `value` field to set it.
 
 * `Speed`: alter speed of the projectile.
 * `Range`: alter range of the projectile.
