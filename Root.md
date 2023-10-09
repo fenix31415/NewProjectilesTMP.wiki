@@ -6,6 +6,12 @@ To do this, you need to create several **instances** of parameters for each _fea
 
 In the "[Triggers](triggers)" section, you can specify the **conditions** under which the projectile released by the game should change its type, as well as which **parameters instance** to choose. To specify this, use the **key** from the settings of the **corresponding feature**. You can use many _features_ at single projectile at once.
 
+Available features:
+* [Homing](Homing)
+* [Multicast](Multicast)
+* [Followers](Followers)
+* [Emitters](Emitters)
+
 ## HomingData
 
 In the "[HomingData](Homing#homingdata)" section, you can configure the parameters for the `Homing` _feature_.
