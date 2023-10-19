@@ -79,7 +79,6 @@ It is possible to set targets for projectiles **evenly** among the detected targ
     {
       "spawn_group": "key_SG_1",
       "spellID": "key_spellFireball"
-      
     }
   ]
 },
