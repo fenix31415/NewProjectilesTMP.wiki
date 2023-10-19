@@ -1,8 +1,8 @@
-In the HomingData section, you can configure the parameters for the **Homing** _feature_. This feature allows the projectile to become homing. You can adjust the trajectory, the intensity of rotation and the method of capturing the target.
+In the `HomingData` section, you can configure the parameters for the **Homing** _feature_. This feature allows the projectile to become **homing**. You can adjust the **trajectory**, the intensity of **rotation** and the **method of capturing** the target.
 
 ## HomingData
 
-This is a map where keys are **strings** (starting with `key_`) and values are **instances of settings** for this feature. The key **identifies** the settings instance. In the [Triggers](Triggers) section, you can specify the instance of settings you need **using this key**.
+This is a map where keys are **strings** (starting with `key_`) and values are **instances of settings** for this feature. The key **identifies** the settings instance. In the [functions](Triggers#triggerfunctions) section, you can specify the instance of settings you need **using this key**.
 
 An instance of settings is an **object** with the following fields.
 
@@ -16,7 +16,7 @@ An instance of settings is an **object** with the following fields.
   * `Nearest` (default): The projectile selects **the nearest** NPC.
   * `Cursor`: The projectile selects **the closest to the cursor** NPC in the specified radius.\
     Specify the radius in the `cursorAngle` field in **degrees**. Reasonable values: 5-15, maximum value: 90.
-* `checkLOS`: is it necessary for the attacker to see the victim (default: false)
+* `checkLOS`: is it necessary for the attacker to see the victim (default: false).
 * `aggressive`: filter on the aggressiveness of the target. It can be one of the following values.
   * `Aggressive`: choose only from currently aggressive targets.
   * `Hostile` (default): choose only from hostile targets.
