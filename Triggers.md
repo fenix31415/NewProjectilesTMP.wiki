@@ -48,7 +48,7 @@ In the `type` field, specify the type of function to be called. It can be one of
 * `SetFollower`: Сделать снаряд Follower.\
    In the `id` field, specify [FollowerData](Followers#followersdata) instance key or `Disable` to disable the function.
 * `ApplyMultiCast`: Запустить MultiCast.\
-   In the `id' field, specify [MulticastData](Multicast#multicastdata) instance key.
+   In the `id` field, specify [MulticastData](Multicast#multicastdata) instance key.
 * `ChangeSpeed`: Изменить скорость снаряда.\
    The function allows you to change the speed value. In the `type` field, specify the type of change (`Set`, `Add`, `Mul`), in the `value` field, specify the value to change.
 * `ChangeRange`: Change the Range of the projectile. Same as for `ChangeSpeed'.
