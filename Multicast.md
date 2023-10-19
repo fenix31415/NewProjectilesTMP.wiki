@@ -46,6 +46,7 @@ This is a map where keys are strings (starting with `key_`) and values are insta
 
 * `spawn_group`: a **key** of the _Spawn Group_ from [MulticastSpawnGroups](Multicast#multicastspawngroups).
 * `TriggerFunctions` (optional): [functions](Triggers#triggerfunctions) to call on every created projectile.
+* `callTriggers`: whether to call triggers with event `ProjAppeared` on new projectiles.
 
 ### Weapon or Spell
 
