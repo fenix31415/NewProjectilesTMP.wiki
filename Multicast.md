@@ -63,25 +63,24 @@ It is possible to set targets for projectiles **evenly** among the detected targ
 
 ```json
 "MulticastSpawnGroups": {
-  "key_shape": {
-    "count": 20,
-    "shape": "FillCircle",
-    "rotRnd": [1,1],
-    "size": 200,
-    "posOffset": [0, 0, 200]
+  "key_SG_1": {
+    "Pattern": {
+      "Figure": {
+        "shape": "Line",
+        "count": 10,
+        "size": 500
+      }
+    }
   }
 },
 
 "MulticastData": {
-  "key_multicast_1": [
+  "key_MC_1": [
     {
-      "weapID": "Current",
-      "spawn_group": "key_shape",
-      "NewProjsType": {
-        "Homing": "key_speed_4",
-        "homing_detection": "Evenly"
-      }
+      "spawn_group": "key_SG_1",
+      "spellID": "key_spellFireball"
+      
     }
   ]
-}
+},
 ```
