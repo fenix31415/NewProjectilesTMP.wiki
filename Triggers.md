@@ -63,14 +63,18 @@ In the `type` field, specify the type of function to be called. It can be one of
 ```json
 "Triggers": [
   {
+    "event": "ProjAppeared",
     "conditions": {
-      "Hand": "Both",
-      "BaseIsFormID": "0x7"
+      "CasterIsFormID": "0x14"
     },
     "TriggerFunctions": {
-      "Multicast": "key_MC_fireball"
-    },
-    "disableOrigin": true
+      "functions": [
+        {
+          "type": "SetHoming",
+          "id": "key_H_1"
+        }
+      ]
+    }
   }
 ]
 ```
