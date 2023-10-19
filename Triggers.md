@@ -1,4 +1,6 @@
-Every time a new projectile appears in the game, it is checked against the **triggers conditions**. If the trigger passed the test, it **modifies** the projectile parameters, **changes** the projectile type, **call** function according to the **data** in `TriggerFunctions`. If several triggers pass the test, then their functions are all **applys**, but the result depends on the feature used. For example, if two triggers use the Homing feature, then the result of the latter is applies. If both triggers use the Multicast feature, then both MultiCasts happens.
+Every time a new projectile appears in the game, it is checked against the **triggers conditions**. If the trigger passed the test, it **modifies** the projectile parameters, **changes** the projectile type, **call** function according to the **data** in `TriggerFunctions`.
+
+If several triggers pass the test, then their functions are all **applys**, but the result depends on the feature used. For example, if two triggers use the Homing feature, then the result of the latter is applies. If both triggers use the Multicast feature, then both MultiCasts happens.
 
 ## Triggers
 
@@ -8,7 +10,7 @@ The `Triggers` section is an **array** of objects with the following fields:
 * The `TriggerFunctions` field is an object of used [features](Triggers#triggerfunctions) in this trigger, as well as their setting instances.
 * The `disableOrigin` field is a boolean value that determines whether to cast the triggered projectile or not (default: false).
 
-## Trigger conditions
+## conditions
 
 Every key-value pair represents a condition. Key is a name of the condition, value -- the value that is needed to the condition.
 The condition functions can be one of the following:
