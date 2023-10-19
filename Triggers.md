@@ -44,9 +44,9 @@ In the `type` field, specify the type of function to be called. It can be one of
 * `SetHoming`: Сделать снаряд самонаводящимся.\
    In the `id` field, specify [HomingData](Homing#homingdata) instance key or `Disable` to disable the function.
 * `SetEmitter`: Сделать снаряд Emitter.\
-   In the `id` field, specify [EmitterData](Emitter#emitterdata) instance key or `Disable` to disable the function.
+   In the `id` field, specify [EmitterData](Emitters#emittersdata) instance key or `Disable` to disable the function.
 * `SetFollower`: Сделать снаряд Follower.\
-   In the `id` field, specify [FollowerData](Follower#followerdata) instance key or `Disable` to disable the function.
+   In the `id` field, specify [FollowerData](Followers#followersdata) instance key or `Disable` to disable the function.
 * `ApplyMultiCast`: Запустить MultiCast.\
    In the `id' field, specify [MulticastData](Multicast#multicastdata) instance key.
 * `ChangeSpeed`: Изменить скорость снаряда.\
