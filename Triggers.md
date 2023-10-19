@@ -16,7 +16,7 @@ The `Triggers` section is an **array** of objects with the following fields:
   * `Cast`: Actor casts a spell.
   * `EffectStart`: Actor get applied an effect.
   * `EffectEnd`: Unimplemented.
-* The `conditions` field is an object of [conditions](Triggers#trigger-conditions) that the trigger **must satisfy**.
+* The `conditions` field is an object of [conditions](Triggers#conditions) that the trigger **must satisfy**.
 * The `TriggerFunctions` field is an object that describes functions that are called if checks passed.
 
 ## conditions
