@@ -51,7 +51,7 @@ In the `type` field, specify the type of function to be called. It can be one of
    In the `id` field, specify [MulticastData](Multicast#multicastdata) instance key.
 * `ChangeSpeed`: Change the projectile speed.\
    The function allows you to change the speed value. In the `type` field, specify the type of change (`Set`, `Add`, `Mul`), in the `value` field, specify the value to change.
-* `ChangeRange`: Change the Range of the projectile. Same as for `ChangeSpeed'.
+* `ChangeRange`: Change the Range of the projectile. Same as for `ChangeSpeed`.
 
 ## Example
 
