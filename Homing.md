@@ -26,18 +26,18 @@ An instance of settings is an **object** with the following fields.
 
 ```json
 "HomingData": {
-    "key_speed_slow": {
-      "type": "ConstAccel",
-      "acceleration": 5,
-      "target": "Nearest",
-      "checkLOS": "true",
-      "aggressive": "Any"
-    },
-    "key_speed_fast": {
-      "type": "ConstSpeed",
-      "rotationTime": 2,
-      "target": "Cursor",
-      "cursorAngle": 10
-    }
+  "key_H_1": {
+    "type": "ConstSpeed",
+    "rotationTime": 1.5,
+    "aggressive": "Any"
+  },
+  "key_H_2": {
+    "type": "ConstAccel",
+    "acceleration": 100,
+    "target": "Cursor",
+    "cursorAngle": 10,
+    "aggressive": "Aggressive",
+    "checkLOS": true
   }
+}
 ```
