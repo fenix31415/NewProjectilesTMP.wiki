@@ -33,16 +33,25 @@ Also it is possible to run triggers as **event callbacks**. In `conditions` obje
 
 ## TriggerFunctions
 
-In the `TriggerFunctions` section , you specify what should change in the projectile if the trigger conditions are passed.\
-This is an object whose **keys** are the **name** of the feature, and the **values** is **key** from the list of data instances of this object.\
-In `HomingRotate` field configure only initial direction on target (pass [HomingData](Homing#homingdata) instance key).\
-To make projectile homing, use `Homing` field instead (pass [HomingData](Homing#homingdata) instance key too).\
-The function `value` can also be `"Disable"`. In this case, the corresponding feature will be disabled when the trigger is called.
+In the `TriggerFunctions` section, specify the functions that are called in this trigger. This is a json-object. In the `disableOrigin` field, specify whether to cancel the launch of the projectile (for `ProjAppeared' condition) (default: false). The `functions` field is an array of objects, each of which describes a trigger function.
 
-There are also two other functions. They can change some variable using the specified number. They can add, multiply and set the value. Use `value` field to set it.
+### functions
 
-* `Speed`: alter speed of the projectile.
-* `Range`: alter range of the projectile.
+In the `type` field, specify the type of function to be called. It can be one of:
+
+* `SetRotation`: Направить снаряд на цель.\
+   In the `id' field, specify [HomingData](Homing#homingdata) instance key.
+* `SetHoming`: Сделать снаряд самонаводящимся.\
+   In the `id` field, specify [HomingData](Homing#homingdata) instance key or `Disable` to disable the function.
+* `SetEmitter`: Сделать снаряд Emitter.\
+   In the `id` field, specify [EmitterData](Emitter#emitterdata) instance key or `Disable` to disable the function.
+* `SetFollower`: Сделать снаряд Follower.\
+   In the `id` field, specify [FollowerData](Follower#followerdata) instance key or `Disable` to disable the function.
+* `ApplyMultiCast`: Запустить MultiCast.\
+   In the `id' field, specify [MulticastData](Multicast#multicastdata) instance key.
+* `ChangeSpeed`: Изменить скорость снаряда.\
+   The function allows you to change the speed value. In the `type` field, specify the type of change (`Set`, `Add`, `Mul`), in the `value` field, specify the value to change.
+* `ChangeRange`: Change the Range of the projectile. Same as for `ChangeSpeed'.
 
 ## Example
 
