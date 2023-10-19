@@ -16,9 +16,11 @@ Every key-value pair represents a condition. Key is a name of the condition, val
 The condition functions can be one of the following:
 
 * `Hand`: compare `value` with the **casting source**. One of the following: `Both`, `Left`, `Right`.
-* `BaseIsFormID`: compare `value` with the projectile's **base** FormID.
+* `ProjBaseIsFormID`: compare `value` with the projectile's **base** FormID.
 * `EffectHasKwd`: check if the projectile's spell has an **effect** with keyword with FormID = `value`.
+* `EffectIsFormID`: compare `value` with the effect FormID.
 * `SpellHasKwd`: check if the projectile's **spell** has keyword with FormID = `value`.
+* `SpellIsFormID`: compare `value` with the spell FormID.
 * `CasterIsFormID`: compare `value` with the projectile **caster** FormID.
 * `CasterBaseIsFormID`: compare `value` with the projectile **caster's base** FormID.
 * `CasterHasKwd`: check if the caster has **keyword** (either on base or in active effects) with FormID = `value`.
