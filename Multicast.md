@@ -24,6 +24,7 @@ _Spawn Group_ settings instance is an **object** with the following fields.
 * `rotOffset`: a value that **added to** every calculated projectile **rotation** (default: [0,0,0]). See 4.
 * `rotRnd`: the maximum value of the **random** projectile **rotation offset** for each axis (default: [0,0]). See 5.
 * `sound`: a method of **playing sound** in a _Spawn Group_. This parameter can take these values.
+  _Still have problems with it_.
   * `Single` (default): play sound **once** for the _Spawn Group_.
   * `Every`: play sound for **every** projectile in the _Spawn Group_.
   * `None`: **do not play** sounds for the _Spawn Group_.
