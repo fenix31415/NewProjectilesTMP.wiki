@@ -39,17 +39,17 @@ In the `TriggerFunctions` section, specify the functions that are called in this
 
 In the `type` field, specify the type of function to be called. It can be one of:
 
-* `SetRotation`: Направить снаряд на цель.\
+* `SetRotation`: Aim the projectile at the target.\
    In the `id' field, specify [HomingData](Homing#homingdata) instance key.
-* `SetHoming`: Сделать снаряд самонаводящимся.\
+* `SetHoming`: Make the projectile homing.\
    In the `id` field, specify [HomingData](Homing#homingdata) instance key or `Disable` to disable the function.
-* `SetEmitter`: Сделать снаряд Emitter.\
+* `SetEmitter`: Make a projectile Emitter.\
    In the `id` field, specify [EmitterData](Emitters#emittersdata) instance key or `Disable` to disable the function.
-* `SetFollower`: Сделать снаряд Follower.\
+* `SetFollower`: Make a projectile Follower.\
    In the `id` field, specify [FollowerData](Followers#followersdata) instance key or `Disable` to disable the function.
-* `ApplyMultiCast`: Запустить MultiCast.\
+* `ApplyMultiCast`: Perform MultiCast.\
    In the `id` field, specify [MulticastData](Multicast#multicastdata) instance key.
-* `ChangeSpeed`: Изменить скорость снаряда.\
+* `ChangeSpeed`: Change the projectile speed.\
    The function allows you to change the speed value. In the `type` field, specify the type of change (`Set`, `Add`, `Mul`), in the `value` field, specify the value to change.
 * `ChangeRange`: Change the Range of the projectile. Same as for `ChangeSpeed'.
 
