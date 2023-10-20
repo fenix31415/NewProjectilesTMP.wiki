@@ -14,7 +14,7 @@ The `Triggers` section is an **array** of objects with the following fields:
   * `HitProjectile`: Actor hits someone with **projectile**.
   * `HitByProjectile`: Actor **was hit** with **projectile**.
   * `Cast`: Actor casts a spell.
-  * `EffectStart`: Actor get applied an effect.
+  * `EffectStart`: Actor get applied an effect. Called frequently for concentration spells.
   * `EffectEnd`: Unimplemented.
 * The `conditions` field is an object of [conditions](Triggers#conditions) that the trigger **must satisfy**.
 * The `TriggerFunctions` field is an object that describes functions that are called if checks passed.
