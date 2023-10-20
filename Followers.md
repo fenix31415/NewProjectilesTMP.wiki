@@ -24,14 +24,17 @@ Set 0 to make projectile instant: it will be **glued** to target point (default:
 
 ```json
 "FollowersData": {
-    "key_follower_fire": {
-      "center": "Point",
-      "point": [0, 0, 70],
-      "shape": "Single",
+  "key_F_1": {
+    "Pattern": {
+      "Figure": {
+        "shape": "Circle",
+        "count": 10,
+        "size": 100
+      },
       "normal": [0, 0, 1],
       "xDepends": false,
-      "rounding": true,
-      "roundingR": 100
+      "posOffset": [0, 0, 100]
     }
-  },
+  }
+},
 ```
