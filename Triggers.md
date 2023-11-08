@@ -44,14 +44,19 @@ In the `TriggerFunctions` section, specify the functions that are called in this
 
 In the `type` field, specify the type of function to be called. It can be one of:
 
-* `SetRotation`: Aim the projectile at the target.\
+* `SetRotationHoming`: Aim the projectile at the target.\
    In the `id` field, specify [HomingData](Homing#homingdata) instance key.
+* `SetRotationToSight`: Aim the projectile at the caster's point of view.
 * `SetHoming`: Make the projectile homing.\
-   In the `id` field, specify [HomingData](Homing#homingdata) instance key or `Disable` to disable the function.
+   In the `id` field, specify [HomingData](Homing#homingdata) instance key.
 * `SetEmitter`: Make a projectile Emitter.\
-   In the `id` field, specify [EmitterData](Emitters#emittersdata) instance key or `Disable` to disable the function.
+   In the `id` field, specify [EmitterData](Emitters#emittersdata) instance key.
 * `SetFollower`: Make a projectile Follower.\
-   In the `id` field, specify [FollowerData](Followers#followersdata) instance key or `Disable` to disable the function.
+   In the `id` field, specify [FollowerData](Followers#followersdata) instance key.
+* `DisableHoming`: disable (Homing)[Homing] feature on the projectile.
+* `DisableFollower`: disable (Followers)[Followers] feature on the projectile.\
+   In the `restore_speed` field, specify whether to set the default speed or not.
+* `DisableEmitter`: disable (Emitters)[Emitters] feature on the projectile.
 * `ApplyMultiCast`: Perform MultiCast.\
    In the `id` field, specify [MulticastData](Multicast#multicastdata) instance key.
 * `ChangeSpeed`: Change the projectile speed.\
