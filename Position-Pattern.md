@@ -41,6 +41,9 @@ The points can be located in the following patterns.
 * `Line`: the points are on a straight **line**.
 * `Circle`: the points are arranged in a **ring**.
 * `HalfCircle`: the points are arranged in a **semiring**.
-* `FillSquare`: Unsupported.
+* `FillSquare`: the points are arranged in a **square**.
 * `FillCircle`: the points are arranged in a **circle**.
-* `Sphere`: the points are located on the **sphere**.
+* `FillHalfCircle`: the points are arranged in an upper **half of a circle**.
+* `Sphere`: the points are located on a **sphere**.
+* `HalfSphere`: the points are located on an upper **half of a sphere**.
+* `Cylinder`: the points are located on a **cylinder**.
