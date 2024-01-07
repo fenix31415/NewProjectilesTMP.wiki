@@ -7,31 +7,42 @@ This is a map where keys are **strings** (starting with `key_`) and values are *
 An instance of settings is an **object** with the following fields.
 
 * `interval`: function call interval.
-* `type`: a [function](Emitters#emitter-type) to call.
 * `limited`: does **number of calls** is limited (default: false). If true, use following keys to configure:
   * `count`: a number of calls (default: 1).
   * `destroyAfter`: whether to **destroy** the projectile **after** the last call (default: false).
+* `functions`: a [functions](Emitters#emitter-functions) to call.
 
 
-### Emitter Type
+### Emitter Functions
 
-In this field, you can specify the type of function you want to perform on projectile. The field has the following values.
+In this array of objects you can specify the functions you want to perform on projectile. In the "type" field set the type of function. The field has the following values.
 
-* `NewProjType`: the function calls **triggers**. In field `NewProjsType` you can set them.
+* `TriggerFunctions`: the function calls [triggers](Triggers#triggerfunctions). In field `TriggerFunctions` you can set them.
 * `AccelerateToMaxSpeed`: the function **accelerates** projectile from current to max speed.\
-   In field `time` you can set the **time to accelerate** from the current speed to the max speed.
+   In field `time` you can set the **time to accelerate** from the current speed to the max speed; in field `speedType` set the type of acceleration.
 
 ## Example
 
 ```json
 "EmittersData": {
-  "key_emitter_1": {
-    "interval": 0.2,
-    "type": "NewProjType",
-    "NewProjsType": {
-      "Multicast": "key_spawn_fireball"
-    },
-    "destroyAfter": true
+  "key_EM_1": {
+    "limited":true,
+    "count": 2,
+    "destroyAfter": true,
+    "interval": 2,
+    "functions": [
+      {
+        "type": "TriggerFunctions",
+        "TriggerFunctions": {
+          "functions": [
+            {
+              "type": "ApplyMultiCast",
+              "id": "key_MC_1"
+            }
+          ]
+        }
+      }
+    ]
   }
 }
 ```
