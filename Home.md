@@ -4,7 +4,7 @@ This mod offers many new features, such as **homing towards the target**, the ab
 
 - The settings are in the `Data/HomieSpells/HomieSpells.json` file.
 - In the [examples](https://github.com/fenix31415/NewProjectilesTMP/tree/master/examples) folder you can find minimal examples of using many functions.
-- You can load the settings directly in the game using `Numpad+7`.
+- You can load the settings directly in the game using `Ctrl+Shift+Q` (default), you can change in `.ini`.
 - I strongly recommend using **VS Code** to validate your file using this [schema](https://github.com/fenix31415/NewProjectilesTMP/blob/master/schema.json). Without its suggestions and validation, it is difficult to write a settings file.
 
 ## Next
