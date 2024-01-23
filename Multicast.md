@@ -37,7 +37,8 @@ In different situations, it may be necessary to orient the projectiles different
 * `ToSight`: projectiles aimed **to** caster's **target**.
 * `ToCenter`: projectiles are aimed **at the center** of the _Spawn Group_.
 * `FromCenter`: projectiles are aimed **from the center** of the _Spawn Group_.
-* `ToTarget`: Unimplemented.
+* `ToTarget`: projectiles are aimed to the target, defined by the [Homing](Homing) function.\
+  In the `rotationTarget` field, set the id of Homing instance.
 
 
 ## MulticastData
