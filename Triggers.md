@@ -13,9 +13,13 @@ The `Triggers` section is an **array** of objects with the following fields:
   * `HitByMelee`: Actor **was hit**.
   * `HitProjectile`: Actor hits someone with **projectile**.
   * `HitByProjectile`: Actor **was hit** with **projectile**.
-  * `Cast`: Actor casts a spell.
-  * `EffectStart`: Actor get applied an effect. Called frequently for concentration spells.
-  * `EffectEnd`: Unimplemented.
+  * `Cast`: Actor **casts** a spell.
+  * `EffectStart`: Actor get **applied** an effect. Called frequently for concentration spells.
+  * `EffectEnd`: Actor get **dispelled** an effect. Called frequently for concentration spells.
+  * `ProjDestroyed`: A projectile is **destroyed**. Usually after **hit**/end of lifetime/end of range.
+  * `ProjImpact`: A projectile hits **someone or something**.\
+     The event emitted even when hitting **REFR**s, not actors, so be careful in conditions/functions.\
+     To get **only actor hits**, use `HitProjectile`/`HitByProjectile`.
 * The `conditions` field is an object of [conditions](Triggers#conditions) that the trigger **must satisfy**.
 * The `TriggerFunctions` field is an object that describes functions that are called if checks passed.
 
