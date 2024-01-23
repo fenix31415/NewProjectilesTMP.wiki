@@ -70,6 +70,7 @@ In the `type` field, specify the type of function to be called. It can be one of
 * `SendAnimEvent`: Sends **animation event**. In the `event` field set the **name** (tag) of the event.
 * `Explode`: **Explodes** at the event position. In the `explosion` field set the [formid](FormIDs) **of the explosion**.
    Spell/effect of explosion is default, not the one from the projectile.
+* `SetColLayer`: Change **collision layer**. In the `layer` field set one of `Actor`, `Spell`, `None`. First collides **only** with actors, second is **default** projectile collision, third **do not collides**.
 
 ## Example
 
