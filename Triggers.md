@@ -62,6 +62,10 @@ In the `type` field, specify the type of function to be called. It can be one of
 * `ChangeSpeed`: Change the projectile speed.\
    The function allows you to change the speed value. In the `type` field, specify the type of change (`Set`, `Add`, `Mul`), in the `value` field, specify the value to change.
 * `ChangeRange`: Change the Range of the projectile. Same as for `ChangeSpeed`.
+* `Placeatme`: **Spawns** an object at the event position. In the `form` field set the [formid](FormIDs) **of the object** to spawn.
+* `SendAnimEvent`: Sends **animation event**. In the `event` field set the **name** (tag) of the event.
+* `Explode`: **Explodes** at the event position. In the `explosion` field set the [formid](FormIDs) **of the explosion**.
+   Spell/effect of explosion is default, not the one from the projectile.
 
 ## Example
 
